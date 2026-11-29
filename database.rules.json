@@ -1,0 +1,10 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "CHANGE_THIS_SECRET_PATH": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
